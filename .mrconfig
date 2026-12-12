@@ -23,10 +23,6 @@ checkout = vcsh clone git@github.com:stefanjenkner/config-tmux.git tmux
 [.config/vcsh/repo.d/vim.git]
 checkout = vcsh clone git@github.com:stefanjenkner/config-vim.git vim
 
-[.config/vcsh/repo.d/vscode.git]
-checkout = vcsh clone git@github.com:stefanjenkner/config-vscode.git vscode
-skip = ! osx
-
 [.cowsay]
 checkout = git clone 'https://github.com/bkendzior/cowfiles.git' .cowsay
 push = :
